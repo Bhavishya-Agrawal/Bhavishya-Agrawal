@@ -1,7 +1,7 @@
 Hi, I'm Bhavishya Agrawal 👋
 Software Developer | Full-Stack Applications | AI Integration
 
-I'm a B.Tech Computer Science student at GLA University (expected May 2027), focused on building full-stack applications and integrating AI into practical product workflows. I work primarily with JavaScript, React, Node.js, Express and MongoDB, alongside Java and SQL.
+I'm a B.Tech Computer Science student at GLA University (graduating in May 2027), focused on building full-stack applications and integrating AI into practical product workflows. I work primarily with JavaScript, React, Node.js, Express and MongoDB, alongside Java and SQL.
 
 I'm interested in software engineering roles where I can contribute to product development, backend systems and AI-enabled applications. I'm based in India and open to full-time opportunities with teams hiring here, including remote-first teams.
 Featured projects
